@@ -1,5 +1,10 @@
 <script setup lang="ts">
 import HelloWorld from './components/HelloWorld.vue'
+import JobAssist from './pages/job-assist.vue'
+import { createRouter, createWebHistory } from 'vue-router'
+
+
+
 </script>
 
 <template>
@@ -10,6 +15,10 @@ import HelloWorld from './components/HelloWorld.vue'
     <a href="https://vuejs.org/" target="_blank">
       <img src="./assets/vue.svg" class="logo vue" alt="Vue logo" />
     </a>
+
+    <router-view />
+
+    
   </div>
   <HelloWorld msg="Vite + Vue" />
 </template>
